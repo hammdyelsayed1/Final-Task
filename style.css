@@ -1,0 +1,115 @@
+body{
+    background-color: black;
+    background: linear-gradient(black, rgb(108, 108, 135), rgb(0, 0, 0));
+    background: linear-gradient(to bottom);
+    color: #f5f5f5;
+    font-family: 'Scheherazade New', sans-serif; 
+}
+
+.box{
+    text-align: center;
+    font-style: bold;
+     font-family: 'Amiri', sans-serif; 
+}
+
+button{
+background: #d4af37;
+color: black;
+padding: 12px 25px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+font-size: 19px;
+}
+button:hover{
+    background: white;
+}
+
+.red{
+    text-align: right;
+    color: #B0B0B0;
+    
+}
+
+.reed{
+    color: #d4af37;
+}
+
+.bio{
+    text-align: center; 
+    color: #f5f5f5;
+
+}
+
+.HA{
+    color: #B0B0B0;
+    text-align: center
+}
+
+.cam{
+    text-align: center;
+    color: #d4af37;
+}
+
+.ul{
+    text-align: center;
+    padding: 0;
+    list-style-position: inside;
+    color: #B0B0B0;
+}
+
+img{
+    width: 1000px;
+    max-width: 700px;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    margin: 50px auto;
+    border-radius: 18px;
+    border: 2px solid #3a3a3a;
+    box-shadow: 0 10px 40px rgb(0, 109, 109);
+    transition: all 0.5s ease;
+    
+
+}
+img:hover{
+    transform: scale(1.2);
+    border-color: #d4af37;
+    cursor: pointer;
+}
+
+hr{
+    border: none;
+    height: 3px;
+    background: repeating-linear-gradient(
+        to right,
+       #d4af37 0px,
+        #d4af37 20px,
+        transparent 20px,
+        transparent 30px
+    );
+}
+
+table{
+    width: 1000px;
+    margin:30px auto;
+    border-collapse:collapse ;
+    background: #242424;
+    color: white;
+    text-align: center;
+}
+th{
+    background: #d4af37;
+    color: black;
+    padding: 20px;
+}
+
+td{
+padding: 12px;
+border: 1px solid #555;
+}
+
+li{
+    color: #B0B0B0;
+    margin: 12px;
+}
